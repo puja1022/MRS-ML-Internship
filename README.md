@@ -1,30 +1,20 @@
 # MRS Machine Learning Internship
 
-This repository contains my task submissions and practical work completed during the MRS Machine Learning Internship.
+Repository for my coursework and weekly tasks in the **MRS (Muslim Revive Skills) Machine Learning Internship — Batch 1**.
 
-## Weekly Tasks
+- **Intern:** Puja Gharti Magar (`MRS-2611-0094`)
+- **Instructor:** Muhammad Ramzan
+- **Duration:** 12 weeks (24 tasks)
 
-| Week | Task | Description | Status |
-|:---:|---|---|:---:|
-| 01 | [W01-T01_Setup](W01-T01_Setup/) | Workspace setup and initial Titanic dataset exploration using Python and Pandas. | Completed |
+## Repository Structure
+
+| Week | Folder | Task | Status |
+|---|---|---|---|
+| Week 1 | [`W01-T01_Setup`](./W01-T01_Setup) | Setup Your ML Workspace (Colab, Kaggle, VS Code, GitHub) | Completed |
+| Week 1 | [`W01-T02_EDA`](./W01-T02_EDA) | Exploratory Data Analysis (EDA) with Charts | Completed |
 
 
-## Tools & Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
-- Git and GitHub
-
-## About This Repository
-
-This repository documents my journey of learning Machine Learning through practical assignments, data analysis, visualization, and hands-on projects.
-
-More tasks and projects will be added as I progress through the internship.
-
----
-
-**MRS Machine Learning Internship | 2026**
+## Workflow
+Each task lives in its own folder with:
+- Executed Jupyter notebook (`.ipynb`) with visible outputs and Markdown explanations
+- Task-level `README.md` summarizing the work done and key takeaways
