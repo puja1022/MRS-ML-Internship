@@ -8,10 +8,13 @@ Repository for my coursework and weekly tasks in the **MRS (Muslim Revive Skills
 
 ## Repository Structure
 
+## Repository Structure
+
 | Week | Folder | Task | Status |
 |---|---|---|---|
 | Week 1 | [`W01-T01_Setup`](./W01-T01_Setup) | Setup Your ML Workspace (Colab, Kaggle, VS Code, GitHub) | Completed |
 | Week 1 | [`W01-T02_EDA`](./W01-T02_EDA) | Exploratory Data Analysis (EDA) with Charts | Completed |
+| Week 2 | [`W02-T01_Cleaning`](./W02-T01_Cleaning) | Data Cleaning: Missing Values, Duplicates and Outliers | Completed |
 
 
 ## Workflow
